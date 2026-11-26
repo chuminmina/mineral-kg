@@ -1,0 +1,5 @@
+# 云端最小依赖：只跑快照模式，不需要 Neo4j / FastAPI / GraphRAG
+streamlit==1.65.0
+pyvis==0.3.2
+pyecharts==2.1.0
+python-dotenv==1.2.4
